@@ -82,7 +82,7 @@ This project reverse engineers the BLE protocol used by Shell Motorsports Collec
 
 **1. Open the controller**
 
-Visit: **[https://himc29.github.io/Shell-Motorsports-Collection-Web-Controller](https://himc29.github.io/Shell-Motorsports-Collection-Web-Controller)**
+Visit: **[https://shellrc.himc29.dev](https://shellrc.himc29.dev)**
 
 No installation needed — just open the link in Chrome!
 
